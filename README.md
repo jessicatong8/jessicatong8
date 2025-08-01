@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-🎓 3rd year Computer Science and Psychology double major at Pomona College
+🎓 3rd year Computer Science and Psychology double major at Pomona College  
 ✨ I’m always looking to bring together people, design, and technology to solve meaningful problems!
 
 🛠 Tech Stack:
