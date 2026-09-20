@@ -24,5 +24,5 @@ Here are some ideas to get you started:
 
 📫 How to reach me:
 - email: jjtb2023@mymail.pomona.edu
-- LinkedIn: **www.linkedin.com/in/jessica-jn-tong**
+- LinkedIn: www.linkedin.com/in/jessica-jn-tong
 
